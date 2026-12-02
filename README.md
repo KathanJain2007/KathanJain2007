@@ -11,6 +11,7 @@ I'm a 2nd year **Computer Science** student at **BMS College of Engineering, Ben
 ## 🚀 What I'm up to
 
 - 🏆 Participated in **5+ hackathons** and reached the **finalist stage in 2**
+- 🛒 Co-built **[EcomMind](https://github.com/KathanJain2007/EcomMind-Final)** — an AI agent for Indian e-commerce sellers that forecasts demand and negotiates restocks with supplier agents inside a spending limit you set, [try it live](https://ecommind-ten.vercel.app)
 - 🤖 Built **[Classroom Agent](https://github.com/KathanJain2007/classroom-agent)** — a 3-agent LangGraph pipeline that turns course notes into a verified exam paper and marking scheme
 - 📦 Co-built **[Shelvo](https://github.com/KathanJain2007/CodeMaxxers-GridPoint)** — a warehouse location optimizer that cuts delivery cost by **31.9%** on Bengaluru demand data, [try it live](https://shelvo-codemaxxers.netlify.app)
 - 📱 Built **[SpendTag](https://github.com/KathanJain2007/daily-balance)** — an offline Android expense tracker that reads bank/UPI SMS and learns your categories
